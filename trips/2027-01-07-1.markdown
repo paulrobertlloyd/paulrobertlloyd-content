@@ -1,0 +1,18 @@
+---
+start: 2027-01-07
+itinerary:
+  - label: Brighton (BTN)
+    locality: Brighton
+    countryName: England
+  - label: Gatwick (GTW)
+    locality: Gatwick
+    countryName: England
+  - label: Gatwick Airport (LGW)
+    locality: Gatwick
+    countryName: England
+  - label: Geneva Airport (GVA)
+    locality: Geneva
+    countryName: Switzerland
+tags:
+  - i5n51
+---
