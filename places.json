@@ -1225,6 +1225,20 @@
     }
   },
   {
+    "name": "Geneva Airport (GVA)",
+    "address": {
+      "locality": "Geneva",
+      "countryName": "Switzerland"
+    },
+    "category": [
+      "airport"
+    ],
+    "geo": {
+      "latitude": 46.23756,
+      "longitude": 6.10921
+    }
+  },
+  {
     "name": "Glasgow Central (GLC)",
     "address": {
       "locality": "Glasgow",
