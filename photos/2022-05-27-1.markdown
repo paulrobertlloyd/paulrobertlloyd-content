@@ -1,5 +1,6 @@
 ---
-date: 2022-05-27T10:54:56.489+01:00
+date: 2022-05-27T10:54:56.489+02:00
+timeZone: Europe/Monaco
 photo:
   - url: /media/2022/147/p1/1.jpg
     alt: View of yachts moored in Port Hurcule with Monte Carlo in the background.

@@ -1,5 +1,6 @@
 ---
-date: 2025-05-31T13:13:06.841+01:00
+date: 2025-05-31T13:13:06.841+02:00
+timeZone: Europe/Amsterdam
 photo:
   - url: /media/2025/151/p1/1.jpg
     alt: Large black bookshelves, desks and indoor trees under diagonal wooden roof beams.

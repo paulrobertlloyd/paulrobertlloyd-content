@@ -1,5 +1,6 @@
 ---
-date: 2022-05-26T18:08:47.372+01:00
+date: 2022-05-26T18:08:47.372+02:00
+timeZone: Europe/Paris
 photo:
   - url: /media/2022/146/p1/1.jpg
     alt: "A wall mounted street lamp casts a shadow in a partially lit alleyway."

@@ -1,5 +1,6 @@
 ---
-date: 2022-08-27T19:04:27.184+01:00
+date: 2022-08-27T19:04:27.184+02:00
+timeZone: Europe/Madrid
 photo:
   - url: /media/2022/239/p1/1.jpg
     alt: Bell towers of the church of Santa María seen above a nearby street.

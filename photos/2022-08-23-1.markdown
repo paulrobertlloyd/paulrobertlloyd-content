@@ -1,5 +1,6 @@
 ---
-date: 2022-08-23T16:11:26.253+01:00
+date: 2022-08-23T16:11:26.253+02:00
+timeZone: Europe/Paris
 photo:
   - url: /media/2022/235/p1/1.jpg
     alt: Ornate signage for the Paris Metro.

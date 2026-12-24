@@ -1,5 +1,6 @@
 ---
-date: 2026-02-09T13:18:32.922Z
+date: 2026-02-09T13:18:32.922+01:00
+timeZone: Europe/Paris
 photo:
   - url: /media/2026/040/p1/1.jpg
     alt: View of a public square as seen through an open door, that’s in shadow. There’s a decorative fountain, people milling about on foot and by motorbike.
