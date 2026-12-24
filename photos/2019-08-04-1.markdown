@@ -1,7 +1,7 @@
 ---
 date: 2019-08-04T22:40:42+01:00
 photo:
-  - url:  /media/2019/216/p1/1.jpg
+  - url: /media/2019/216/p1/1.jpg
     alt: Old business card for an estate agent called Richard Pine Coffin.
 ---
 
