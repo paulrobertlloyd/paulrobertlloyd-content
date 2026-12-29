@@ -290,6 +290,20 @@
     }
   },
   {
+    "name": "Bayeux Townhouse, Rue Montfiquet",
+    "address": {
+      "locality": "Bayeux",
+      "countryName": "France"
+    },
+    "category": [
+      "accommodation"
+    ],
+    "geo": {
+      "latitude": 49.2817306,
+      "longitude": -0.7105562
+    }
+  },
+  {
     "name": "Belfast International Airport (BFS)",
     "uid": "https://belfastairport.com",
     "address": {
@@ -560,7 +574,7 @@
       "countryName": "United States"
     },
     "category": [
-      "hotel"
+      "accommodation"
     ],
     "geo": {
       "latitude": 36.116173,
@@ -1462,7 +1476,7 @@
       "countryName": "United States"
     },
     "category": [
-      "hotel"
+      "accommodation"
     ],
     "geo": {
       "latitude": 34.01173,
@@ -1490,7 +1504,7 @@
       "countryName": "United States"
     },
     "category": [
-      "hotel"
+      "accommodation"
     ],
     "geo": {
       "latitude": 35.10866,
@@ -1510,6 +1524,20 @@
     "geo": {
       "latitude": 53.307688,
       "longitude": -4.631062
+    }
+  },
+  {
+    "name": "Home",
+    "address": {
+      "locality": "Brighton",
+      "countryName": "England"
+    },
+    "category": [
+      "accommodation"
+    ],
+    "geo": {
+      "latitude": 50.828813,
+      "longitude": -0.140938
     }
   },
   {
@@ -1534,7 +1562,7 @@
       "countryName": "United States"
     },
     "category": [
-      "hotel"
+      "accommodation"
     ],
     "geo": {
       "latitude": 30.26057,
@@ -1670,6 +1698,34 @@
     "geo": {
       "latitude": 52.631188,
       "longitude": -1.125187
+    }
+  },
+  {
+    "name": "LeShuttle Calais Terminal",
+    "address": {
+      "locality": "Calais",
+      "countryName": "France"
+    },
+    "category": [
+      "station"
+    ],
+    "geo": {
+      "latitude": 50.9359414,
+      "longitude": 1.8125842
+    }
+  },
+  {
+    "name": "LeShuttle Folkstone Terminal",
+    "address": {
+      "locality": "Folkstone",
+      "countryName": "England"
+    },
+    "category": [
+      "station"
+    ],
+    "geo": {
+      "latitude": 51.0944278,
+      "longitude": 1.1220981
     }
   },
   {
@@ -3297,7 +3353,7 @@
       "countryName": "United States"
     },
     "category": [
-      "hotel"
+      "accommodation"
     ],
     "geo": {
       "latitude": 37.785084,
