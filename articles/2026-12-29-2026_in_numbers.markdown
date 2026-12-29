@@ -1,0 +1,178 @@
+---
+title: 2026 in numbers
+date: 2026-12-29T13:40:00+00:00
+location:
+  locality: Bexhill-on-Sea
+  countryName: England
+summary: A year of getting out more, trying new things and occasionally falling over.
+category:
+  - events
+  - personal
+  - travel
+  - website
+tags:
+  - year_in_numbers
+---
+
+Continuing with [the yearly tradition][1], here are some counts from the past year. See if you can spot the underlying story of 2026.
+
+## Posts
+
+| Year | Articles | Notes | Photos | Jams | Total |
+|------|---------:|------:|-------:|-----:|------:|
+| 2026 |        9 |    31 |     10 |    5 |    55 |
+| 2025 |       11 |    18 |      9 |    1 |    39 |
+| 2024 |       11 |    35 |     42 |    4 |    92 |
+| 2023 |       23 |    38 |     50 |    0 |   111 |
+| 2022 |       11 |    69 |     32 |    0 |   112 |
+
+Not much writing, but the number of notes and jams I posted underscores how eventful the last 12 months were. Unfortunately, you see little of this reflected in the number of photos I shared.
+
+## Travel
+
+| Year | Trips |  Distance |  Carbon |
+|------|------:|----------:|--------:|
+| 2026 |     6 | 13,990 km | 1044 kg |
+| 2025 |     4 |  5,713 km |  271 kg |
+| 2024 |     3 |  8,742 km |  287 kg |
+| 2023 |     6 |  6,439 km |  215 kg |
+| 2022 |     6 |  8,093 km |  263 kg |
+| 2021 |     1 |  1,624 km |   54 kg |
+
+For the first time in many years, I flew to 2 different holiday destinations, as you can see in both distance travelled and carbon emitted. Of the 6 separate trips I took, I spent 2 on my own. This was out of character, but it’s a trend I’d like to carry into 2027.
+
+## Events
+
+| Year | Cinema | Other | Total |
+|------|-------:|------:|------:|
+| 2026 |     12 |    26 |    38 |
+| 2025 |      5 |    10 |    15 |
+| 2024 |      6 |    14 |    20 |
+| 2023 |      5 |    13 |    18 |
+| 2022 |      7 |     9 |    16 |
+| 2021 |      4 |     7 |    11 |
+
+By far the largest number of events and cinema outings recorded on this website in any given year. 2026 was the year I finally got out more.
+
+Of these, the highlight has to be meeting [Margaret Calvert][2] in March. I still can’t believe how brilliantly modest she was, especially given all she’s achieved.
+
+Joining my Good Machine colleagues to see Mike play Magaldi in a [TWODS][3] performance of _Evita_ probably comes a close second – oh what a circus, oh what a show!
+
+Not reflected in these numbers is how many of these events I attended with friends and colleagues (I count 21). Nor does it include dinners, trips to the pub or evenings watching England progress to the World Cup semi-final. Quite the year.
+
+## Activities on Strava
+
+| Year | Cycling | Running | Swimming | Walking |   Total |
+|------|--------:|--------:|---------:|--------:|--------:|
+| 2026 |  3h 34m | 14h 23m |   8h 48m | 35h 34m | 62h 19m |
+| 2025 |  3h 12m |  1h 00m |   6h 13m |      0m | 10h 25m |
+| 2024 |      0m |  3h 26m |   2h  9m |     56m |  6h 31m |
+| 2023 |      0m |      0m |   3h 46m |   9h 4m | 12h 50m |
+| 2022 |  4h  2m |      0m |   6h 21m |  8h 32m | 18h 55m |
+
+Not to belabour the point, but I got out of the house quite a bit over these 12 months, and am fitter and healthier for it.
+
+The above table doesn’t account for 5 mornings of [tentative skiing/falling over on snow][4] in early February, or twice-weekly sessions in the gym. The increase in walking hours is likely the result of me deciding to start [wearing an Apple Watch][5] in April.
+
+In March and July, I took part in [Tuff Fitty][6] Aquathlons in Littlehampton with Jon, and in May competed in the Arundel Lido sprint triathlon.
+
+In September, Kate and I completed the [Surrey Three Peaks Challenge][7] in just under 8 hours, which I was very pleased with. I’m tempted to try another of these challenges again next year, maybe in [Yorkshire][8]?
+
+In December, I achieved my fitness goal for the year, completing the [Deka Atlas][9] fitness competition in under an hour. I completed this shortly before being violently sick, which I take to mean that I could have completed it in a better time had I not been coming down with something. I need to decide on a fitness goal for next year, but I’d like to see if I can complete the Atlas with a better time.
+
+## Check-ins on Swarm
+
+| Year | Check-ins |
+|------|----------:|
+| 2026 |         0 |
+| 2025 |       295 |
+| 2024 |       928 |
+| 2023 |      1008 |
+| 2022 |       941 |
+| 2021 |       785 |
+
+I finally kicked the habit! Though ironically, this is the year when a more definitive record of all the places I visited might have been helpful.
+
+## Contributions on GitHub
+
+| Year | Commits |
+|------|--------:|
+| 2026 |   2,111 |
+| 2025 |   2,278 |
+| 2024 |   4,616 |
+| 2023 |   5,721 |
+| 2022 |   8,014 |
+
+I’ve started to lose confidence in these numbers as they seem to change every year. However, the continued trend downwards is worth noting. I made some progress on [Indiekit][10], though that was largely thanks to the contributions of others, but otherwise spent little time on side projects.
+
+## Dates on Breeze
+
+| Year | People |
+|------|-------:|
+| 2026 |     10 |
+| 2025 |      1 |
+| 2024 |      2 |
+| 2023 |      4 |
+| 2022 |      2 |
+
+The numbers speak for themselves but dating apps increasingly feel like a dead end, even for those designed to ensure people actually meet each other.
+
+## Finishing positions at the pub quiz
+
+| Date                                |         Position |
+|-------------------------------------|-----------------:|
+| 25 February                         |    3rd from last |
+| 10 June                             |    3rd from last |
+| 17 June                             |           🥇 1st |
+| 1 July                              |           🥈 2nd |
+| 8 July                              | 🍾 2nd from last |
+| 22 July                             | 🍾 2nd from last |
+| 29 July                             |             =4th |
+| 5 August                            |              9th |
+| 19 August                           |      🥇 =1st[^1] |
+| 26 August                           |              5th |
+| 3 September (Metropolis, Vauxhall)  |              8th |
+| 16 September                        |             =5th |
+| 23 September                        |              5th |
+| 7 October                           |           🥉 3rd |
+| 21 October (The Castle, Farringdon) |           🥉 3rd |
+| 16 December                         |           🥇 1st |
+
+A regular fixture this year was competing with a few Good Machine colleagues (though typically Kate, Thomas and Mike) in the Wednesday night pub quiz at the [Royal Oak in Borough][11]. Initially, we called our team _Quiz Machine_ until Brage pointed out that a more obvious name was _Answer Machine_. We won 3 times and came second from last twice, stocking up the office fridge with bottles of wine in the process.
+
+I also competed in a few quizzes in Brighton with Becky, though sadly with no wins to our name.
+
+## Purchases from Decathlon
+
+That I was trying a few new sports this year meant spending an inordinate amount of time in [Decathlon][12] whose products are both high quality and reasonably priced, perfect for a beginner.
+
+| Item                          |       Price |
+|-------------------------------|------------:|
+| 3 × Merino wool ski socks     |      £48.57 |
+| 2 × Thermal leggings          |      £69.98 |
+| 2 × Thermal ski base layer    |      £29.98 |
+| Touch-sensitive winter gloves |       £9.99 |
+| Short-distance tri-suit       |      £39.99 |
+| Silicone swimming cap         |       £2.99 |
+| Gym trainers                  |      £14.99 |
+| Hiking trousers               |       £7.99 |
+| Warm ski gloves               |      £19.99 |
+| Waterproof ski trousers       |      £49.99 |
+| **Total**                     | **£294.46** |
+
+Those last 2 purchases hint at what is to come. If I have any hope of replicating these sorts of counts next year, I’ll need to up my game. And it starts with a short ski trip in January.
+
+[1]: /collections/year_in_numbers/
+[2]: https://en.wikipedia.org/wiki/Margaret_Calvert
+[3]: https://www.twods.org
+[4]: /2026/054/a1/ski-school/
+[5]: /2026/298/a1/watch_trap/
+[6]: https://www.tuff-fitty.co.uk
+[7]: https://www.threepeakschallenge.uk/surrey-three-peaks-challenge
+[8]: https://www.threepeakschallenge.uk/yorkshire-three-peaks-challenge
+[9]: https://uk.spartan.com/en/deka/atlas
+[10]: https://github.com/getindiekit/indiekit
+[11]: https://www.royaloaklondon.co.uk
+[12]: https://www.decathlon.co.uk
+
+[^1]: We lost the tie-breaker question, so missed out on the £50 bar tab.
