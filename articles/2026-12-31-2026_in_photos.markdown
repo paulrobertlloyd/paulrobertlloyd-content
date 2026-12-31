@@ -1,0 +1,90 @@
+---
+title: 2026 in photos
+date: 2026-12-31T11:25:00+00:00
+location:
+  locality: Bexhill-on-Sea
+  countryName: England
+summary: Selected photos from a year of travel around Europe and destinations closer to home.
+featured:
+  url: /media/2026/365/a1/brighton_preston_park_velodrome.jpg
+  alt: Silhouettes of six cyclists ride on a track against a warm, orange sunset. In the background, a cricket pitch and houses illuminated by the fading light.
+category:
+  - personal
+  - photography
+  - travel
+---
+
+![A close-up view of the upper stories of a tall, cylindrical parking garage at night. Horizontal tiers of dark concrete facade and white-lit ceilings form a repeating geometric pattern that curves upward against a dark sky.](../media/2026/365/a1/lyon_part_dieu.jpg '31 January: Parking garage near Lyon Part-Dieu.')
+{.align-bleed}
+
+![A panoramic daytime shot of a bustling ski resort nestled in a snowy mountain valley under a partly cloudy blue sky, featuring alpine hotels, apartment buildings and pine trees blanketed in snow.](../media/2026/365/a1/sestriere.jpg '5 February: Snow covered Sestriere, Italy.')
+{.align-bleed}
+
+![Passengers with umbrellas walk along a rain-slicked train platform next to a train at night beneath a large arched glass and metal roof. The warm yellow lights cast long reflections on the wet ground, creating a moody and atmospheric scene.](../media/2026/365/a1/brighton_station.jpg '9 February: Rainy return to Brighton station.')
+{.align-bleed}
+
+![A long-haired dachshund sleeps peacefully in a patch of sunlight on a tan doormat inside a shop doorway, with colourful decor visible in the background.](../media/2026/365/a1/porto_dog.jpg '12 March: Letting a sleeping dog lie in the Porto sunshine.')
+{.align-bleed}
+
+- ![Golden late-afternoon sunlight catches the intricate blue tile facades and balconies of tall, narrow historic buildings.](../media/2026/365/a1/porto_apartments_1.jpg '12 March: Sunlit apartments in Porto.')
+
+- ![Two silhouetted pedestrians walk away down a narrow cobblestone street framed by tall, shadowed buildings, leading the eye toward a sunlit square and a distant church tower.](../media/2026/365/a1/porto_street.jpg '15 March: Shaded street.')
+
+- ![Multi-story stone building facade featuring rectangular windows with dark frames and long black balconies, topped with decorative chimneys against a clear blue sky.](../media/2026/365/a1/porto_apartments_2.jpg '15 March: Contrasting lines.')
+{.align-bleed}
+
+![A wide-angle landscape shot showing a line of wooden marker poles stretching into the distance across wet mudflats under a dramatic cloudy sky, with light reflecting off shallow pools of water.](../media/2026/365/a1/lindisfarne_causeway.jpg '28 April: Pilgrim’s Way leading away from the Holy Island of Lindisfarne.')
+{.align-bleed}
+
+![A group of hikers enjoy the panoramic view of a city from a rocky hilltop during sunset, with one person standing atop a higher rock taking a photo with a smartphone.](../media/2026/365/a1/edinburgh_arthurs_seat.jpg '29 April: People sat and stood upon Arthur’s Seat, Edinburgh.')
+{.align-bleed}
+
+![Silhouettes of six cyclists ride on a track against a warm, orange sunset. In the background, a cricket pitch and houses illuminated by the fading light.](../media/2026/365/a1/brighton_preston_park_velodrome.jpg '8 May: Cyclists on Preston Park Velodrome, Brighton.')
+{.align-bleed}
+
+![A row of colourful vintage vending machines featuring different products with illuminated signs above each, including Stockings, Cocktail, Coffee, Ammunition, and Candy.](../media/2026/365/a1/design_museum_vending_machines.jpg '21 June: Vending machines from the set of Asteroid City. ‘Wes Anderson: The Archives’ at the Design Museum, Kensington.')
+{.align-bleed}
+
+![A neon sign reading ‘IT’S ALWAYS YOUR FAVOURITE SINS THAT DO YOU IN’ in bright white cursive letters, set against a colourful, chaotic collage backdrop enclosed in a dark, paint-splattered frame.](../media/2026/365/a1/walthamstow_gods_own_junkyard.jpg '25 July: Neon signage in God’s Own Junkyard, Walthamstow.')
+{.align-bleed}
+
+![A crowd of people gathers outside a colourful pub decorated with Pride flags, including the transgender pride flag and the rainbow flag, celebrating in a cheerful, sunny mood.](../media/2026/365/a1/brighton_pride.jpg '1 August: Brighton Pride Parade approaching Preston Circus, Brighton.')
+{.align-bleed}
+
+![A high-angle view of the sprawling city of Athens, showing dense architecture extending toward mountains under a clear blue sky.](../media/2026/365/a1/athens_cityscape.jpg '12 August: Looking over the streets of Athens from the Acropolis.')
+{.align-bleed}
+
+- ![Large abstract metal sculptures resembling upward-pointing wings stand on the sandy shore of Omaha Beach against a clear blue sky and ocean horizon, with a small dog sniffing the sand nearby.](../media/2026/365/a1/normandy_omaha_beach_les_braves.jpg '5 September: ‘Les Braves’ memorial, Saint-Laurent-sur-Mer.')
+
+- ![Rows of uniform white cross headstones stand arranged on a well-maintained green lawn under a bright sky, framed by dark tree branches at the top.](../media/2026/365/a1/normandy_omaha_beach_war_cemetery.jpg '5 September: Normandy American Cemetery, Colleville-sur-Mer.')
+{.align-bleed}
+
+&nbsp;
+
+- ![An upward, angled view of the towering Bayeux Cathedral against an overcast sky. A lush green ivy-covered wall fills the bottom left corner, and a streetlamp extends from the wall towards the right side of the frame.](../media/2026/365/a1/normandy_bayuex_cathedral_1.jpg '6 September: Bayeux Cathedral.')
+
+- ![An ornate white marble sculpture of a seated figure holding a golden cross mounted on the stone wall of the imposing cathedral interior, positioned above decorated archways and rows of columns.](../media/2026/365/a1/normandy_bayuex_cathedral_2.jpg '6 September: Inside Bayeux Cathedral.')
+
+- ![A man wearing a straw hat and blue shirt stands by a wooden easel, painting a landscape scene with a harbor and buildings in the background.](../media/2026/365/a1/normandy_honfleur.jpg '6 September: Painter in Honfleur.')
+{.align-bleed}
+
+![The pier stands on iron pylons extending into the sea under a pink and orange sunset sky. The pier features white buildings with two towers and a glowing sign reading ‘Brighton Palace Pier’.](../media/2026/365/a1/brighton_pier.jpg '3 October: Brighton Palace Pier under a pink sunset.')
+{.align-bleed}
+
+![An older woman wearing a light blue dress and pink purse walks past the entrance of a stone house featuring bright blue shutters and double doors.](../media/2026/365/a1/cote_d_azur_antibes_blue.jpg '13 October: Lots of blue in Antibes, Côte d’Azur.')
+{.align-bleed}
+
+- ![An elevated, panoramic view, looking down over a rugged coastline below. A French flag flutters atop a stone rooftop in the lower-left corner, while dramatic, sunlit clouds fill a bright blue sky above the glistening water and distant peninsula.](../media/2026/365/a1/cote_d_azur_eze_bay.jpg '15 October: View of the Cote d’Azur from Èze.')
+{.align-bleed}
+
+- ![A large white arched stone viaduct crossing a lush, tree-covered valley with mountains in the background dotted with buildings. Cars drive across the bridge under a clear blue sky.](../media/2026/365/a1/cote_d_azur_eze_bridge.jpg '15 October: The Devil’s Bridge, Èze.')
+{.align-bleed}
+
+![A serene beach at dusk with a dark pebbled shoreline meeting a calm sea under a vibrant purple, pink, and orange gradient sky. A slender crescent moon glows in the upper left, and a distant city skyline sparkles along the horizon.](../media/2026/365/a1/cote_d_azur_nice_sunset.jpg '15 October: Nice sunset.')
+{.align-bleed}
+
+![A picturesque coastal landscape showing a rocky shoreline meeting calm blue water, with lush green hillsides dotted with Mediterranean villas and architecture under an overcast sky.](../media/2026/365/a1/cote_d_azur_cap_d_ail.jpg '16 October: Cap-d’Ail, Côte d’Azur.')
+{.align-bleed}
+
+![An upward-facing view of an arched, vaulted ceiling divided into a grid pattern filled with colourful painted heraldic shields and crests surrounded by intricate floral or scrollwork ornamentation.](../media/2026/365/a1/brighton_st_martins_church.jpg '29 November: Painted shields on the nave ceiling of St. Martin’s Church, Brighton.')
+{.align-bleed}
