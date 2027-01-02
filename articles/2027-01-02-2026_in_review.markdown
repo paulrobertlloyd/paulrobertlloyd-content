@@ -1,0 +1,177 @@
+---
+title: 2026 in review
+date: 2027-01-02T11:40:00Z
+location:
+  locality: Bexhill-on-Sea
+  countryName: England
+summary: Time flies when you’re having fun.
+featured:
+  url: /media/2027/002/a1/image.png
+  alt: A black and white wide-angle photograph of a snowy ski resort with a small ski lift station and skiers standing on the slopes. In the background, a range of jagged, snow-dusted mountains stretches across the horizon under an overcast sky.
+category:
+  - personal
+  - travel
+tags:
+  - year_in_review
+---
+
+![A black and white wide-angle photograph of a snowy ski resort with a small ski lift station and skiers standing on the slopes. In the background, a range of jagged, snow-dusted mountains stretches across the horizon under an overcast sky.](../media/2027/002/a1/image.png 'View from the top of Mount Fraiteve, Sestriere, Italy.')
+{.align-bleed}
+
+As I sit again in Bexhill’s De La Warr Pavilion to begin this end-of-year review, it seems only a matter of weeks since I was here preparing [the last one][1]. I concluded that by noting a “visceral sense of time passing at an alarming rate”, and this was a theme that continued into 2026.
+
+## Everything I learnt about life I learnt falling down a mountain
+
+45 years old, and reluctantly middle-aged, I approached the new year with an attitude of curiosity and experimentation, grabbing any passing opportunity for a new or fun activity.
+
+That’s why, during the first week of February, I found myself in Sestriere with a ski instructor shouting at me as I tumbled down the Italian Alps. Learning to ski was physically challenging, mentally exhausting and emotionally rewarding.
+
+One moment I was getting my boots fitted; the next I was being dragged uphill by a button lift before nervously negotiating my descent. A moment later, I was enjoying après-ski amid the thumping sound of Euro-pop; next drinking a hot chocolate in sleepy Montgenèvre and saying my goodbyes. Before I knew it, I had arrived back in a rain-sodden Brighton, wondering where the week had gone.
+
+It was a short but formative adventure, and one with [plenty of lessons to take from it][2]. I’m not sure I fully absorbed any of them, though not for want of trying.
+
+## Oil in the Good Machine
+
+Returning to work, attention turned to helping our new interaction designer, Mal, settle in and become familiar with Good Machine’s slightly chaotic ways. I spent a number of extra days in London during his first month, but he took to the role with ease. Before long, he had helped deliver clinic bookings, the last remaining product gap in Mavis.
+
+Martin joined as the team’s third designer in March to take on a stream of work around children’s vaccination history. The team grew significantly over the course of the year, and while I look back fondly on the days when we were only a handful, I enjoyed getting to know my new colleagues.
+
+For the first time in several years, my workload lightened and the job was no longer all-consuming.
+
+While this was undoubtedly a positive development, I’d be lying if I said I didn’t miss being a critical dependency. In fact, I started to feel like a spare part as I worked through a backlog of smaller features and design defects, essentially cleaning up the mess I’d created in previous years.
+
+The extra capacity did mean I finally got round to designing [Good Machine’s website][3], though looking at it you might wonder why it took so long.
+
+## Ghosts in the bad machines
+
+For as long as I can remember my job has been my hobby, with a blurred line between the two. That changed this year. I contributed little to [NHS.UK frontend][4], and merely maintained the many [X-GOVUK][5] projects I’d spun up in previous years.
+
+The same was true for other side projects. This website got few updates and I published only a handful of articles. [Bradshaw’s Guide][6] got little attention either.
+
+[Indiekit][7] saw some development (7 releases, 621 commits), though mostly thanks to contributions and feedback from users like Ricardo, Anthony and Naty. Taking on more of a maintainer role, I was no longer a one-man band but conductor of an orchestra.
+
+Much of that orchestration was with AI chatbots or their output. My ‘firewall’ still stands (no write access to my computer, no integrations in my code editor), but that didn’t stop me from accepting AI-authored contributions to Indiekit, or using it to quickly prototype features at work.
+
+I even experimented with [Purpose][8], an AI life coach. All I’ll say is that, at one point, it got confused over the correct order of the months and generally struggled with the passage of time.
+
+Being less hard-line about using AI was the pragmatic approach, but asking unruly robots to take on ever more complex programming tasks – or worse, give life advice – is a slippery slope. At times it felt like volunteering to have a frontal lobotomy performed by an axe murderer.
+
+## Curbed enthusiasm
+
+Partly due to AI, but perhaps for other reasons too, it’s hard not to conclude that my enthusiasm for the web had started to wane. The upside was being able to focus my attention elsewhere, and notably away from screens.
+
+I started reading in my spare time and in April joined my local library. I enjoyed [Bob Mortimer’s biography][9] and his [first][10] [two][11] novels, but was unable to finish [_The Great Gatsby_][12]. I only made a tentative start on [_The Go-between_][13]. Okay, I’m clearly not a vivacious reader, but it’s a start.
+
+I also put my mind to addressing long-overdue home improvements. In January, I let two damp-proofers demolish half my flat to install a waterproof membrane, I got the railings on my outside steps replaced in June, and had a new front door fitted in July. I even got round to fixing the small door under the outdoor steps, three years after the burglar tore it apart.
+
+With a fitness tracker strapped to my wrist and a bag of protein powder in my kitchen, I competed in several hybrid fitness competitions, two aquathons and a sprint triathlon. With twice-weekly sessions with my personal trainer, semi-regular swims and the occasional run, I finished the year stronger, healthier and almost 5kg lighter.
+
+## The places in between
+
+Asked for my travel plans 12 months ago, I would have pointed to several locations in Germany. The year had other ideas.
+
+In March, I spent a long weekend in Porto with my brother and two eldest nieces, Maria and Ana. This was the first time I’d holidayed with my family since 2018, when they were living in Brazil.
+
+Porto was our destination because Maria wanted to see [Rodrigo Teaser][14], a Michael Jackson tribute artist, in concert. His performance was adequate and the staging was woeful. The audience didn’t seem that enthused by it either. The two full days we spent in the city were grey and wet, though thankfully bookended by half-days filled with brilliant sunshine. I love Porto, especially when the sunlight illuminates its somewhat ramshackle buildings. I enjoyed it even more in the company of my family.
+
+Looking for a break closer to home, in April I decided to visit [places I usually speed past when travelling on the East Coast Main Line][15]. On my way north, I took a detour via Cannock to spend the day with Ellen, having not seen her for five years. It was so lovely to have a proper catch-up after so long.
+
+From there I headed to Durham, spending three nights in the city before venturing on to Berwick-upon-Tweed, base for the remainder of my week in the North East. I crossed the causeway to Lindisfarne, climbed Arthur’s Seat in Edinburgh and finished with a coastal walk from St. Abbs to Eyemouth. And on the way back home, I stopped off in Newcastle to spend the day working with Mal.
+
+I have some ideas for trips I can take in 2027 and have already booked the first. I enjoyed the spontaneity of this year’s excursions and hope to take more similarly unplanned trips in the coming year.
+
+## Highs, lows and false flats
+
+May began by [saying goodbye to my mum’s dog Teazle][16]. Part of our family since 2009, she had become a familiar feature of visits to my parents, and stays there feel emptier without her around to cuddle.
+
+In this year of contrasts, not long after came what I can only describe as the perfect day. It started with a serendipitous moment, before an invitation I’d been considering was accepted before I’d even had the chance to properly offer it. For a few days, everything seemed to be going my way.
+
+That weekend, I competed in my first triathlon. At the start of the cycling leg I encountered a false flat: a section of road that looked like an easy downhill because of the surrounding landscape, but was in fact a long, gradual uphill slog. I finished with a numerically pleasing time of 1:55:55, but finished third from last.
+
+This was never my race to win.
+
+Ever the romantic, I’d hoped the story of my year might follow that of Lando Norris’ Formula One World Championship campaign; early success, a few slip-ups but ultimately winning honours at the last, if only by a point.
+
+Instead, 2026 turned out more like George Russell’s season: a fleeting triumph followed by a succession of setbacks, misjudgements and unexpected competition. I had a great deal of sympathy watching Russell’s post-race interviews towards the end of the year, both of us seemingly longing for the Christmas break before starting afresh in 2027.
+
+## All the lights that light the way are blinding
+
+From one tortured sporting analogy to another: would I really want England to win the World Cup? Knowing that raised expectations can lead to disappointment, there’s a strange comfort in never quite achieving what you want, even something admirable in continuing to try anyway. Perhaps there’s an underlying fear, too, that the achievement might ultimately prove anticlimactic. Then what?
+
+Regardless, I dutifully followed as England progressed through the group stage and round of 32, with games often timed to kick-off before or just after the regular Wednesday evening pub quiz. I stayed up until 4am to watch the round of 16 match against Mexico – quite possibly the most exhilarating and impressive game I’ve seen the team play since the 5-1 win over Germany in 2001. I watched England scrape through their quarter-final against Norway at Rob’s; then, in a crowded South London pub, witnessed a predictable collapse after an early lead against Argentina in the semi-final. I needn’t have feared celebrating anything that evening.
+
+In August, I spent another holiday with my family, this time joining my brother and Ana for five days in Athens. In short, it’s a nice place to visit if you’re a fan of masonry and rubble of varying vintage. My brother said “this is what austerity looks like”, and he wasn’t wrong. Being in Greece meant missing the solar eclipse, but I did see a large, bright shooting star with an incredibly long tail, and made a wish.
+
+As August concluded, I reluctantly drew a line under the long, hot summer. It was one of pub quizzes and spritzes, second dates and underwhelming steaks, long walks and deep chats, and an impromptu karaoke session that continued long into the night. There was also the Clearleft alumni picnic, which I somehow managed to mostly miss, alongside Pride, Kiba’s 40th birthday party and team off-sites with cameos from Gillian Anderson and Count Binface.
+
+## Holding back the year
+
+At the start of September, I convinced Jon to travel further afield for our annual weekend getaway. This involved driving to Bayeux via _Le Shuttle_, but the long journey was worth it. There is so much to see in Normandy with its landing beaches, war cemeteries and many, many military museums. Watching _Saving Private Ryan_ one evening gave gruesome texture to what we had seen during the day.
+
+As the days started getting shorter and the light began to fade, a dull melancholy set in that never fully went away.
+
+At the end of the month, Kate suggested a hike to shift my autumnal blues. Having read about the different [Three Peaks Challenges][17], I suggested we try [a route through the Surrey Hills][18], walking from Holmbury Hill to Leith Hill, ending with a steep climb up Box Hill. We completed it in just under 8 hours, a time I was very pleased with – and only one blister!
+
+Soon after I headed back to France, this time further south, to Nice. Here I could happily wear shorts and a T-shirt again, take long walks along the French Riviera and squeeze out the last warm rays of sunshine. I headed home just as grey clouds were rolling in over the Mediterranean.
+
+Short of a trip to the Southern Hemisphere, summer was truly over.
+
+## Nostalgia is a terrible drug
+
+I was particularly conscious of the changing seasons, not helped by their irregularity, with green leaves still hanging from trees in late October. By now I was treating [the calendar as a succession of anniversaries][19], or countdowns to the next planned activity. I found myself reviewing cuts and spots as they slowly faded from my skin, and observed the gradual deterioration of the trainers I had bought in April, themselves tied to an unfortunate memory.
+
+The year was full of adventures with friends new and old, as well as plenty of quality time with my family. But I also endured periods of anticipation, anxiety, heartache, longing, confusion, worry and disappointment – almost every conceivable emotion.
+
+As ambiguity became clarity, and anxiety gave way to acceptance, I was left with diminished hopes and unmet expectations. The remainder of the year seemed to pass without the same energy or purpose, and felt empty in comparison.
+
+[Ian Dunt’s newsletter from August][20] summed it up best:
+
+> Nostalgia is a terrible drug: it is a fiction which serves to undermine you at the point of experience and pile all the enthusiasm into whatever has already passed. If it is allowed to grow without restraint, it will suck all the joy from you, turning you into a passenger in your own life.
+
+He was right about this, though his theatre and restaurant recommendations fell wide of the mark.
+
+## More than this
+
+At November’s [_FFConf_][21], Cennydd spoke about [hauntology][22]: the idea that unrealised possibilities and abandoned hopes can shape the present.
+
+This was an all-too-accurate description of how I was experiencing the year, particularly as it contained a definitive sliding-doors moment. Given what I knew at the time, and everything I learned afterwards, I’m confident I made the right decision. But is the right decision always the _right_ decision? Wasn’t I meant to be grabbing every opportunity available to me?
+
+Whatever the alternative timeline may hold, this one helped me better understand how conscientious, considered and cautious I can be, and how my tendency to overthink prevents me from letting things unfold naturally. I spent much of the year trying to make sense of things while they were happening, rather than simply experiencing them. I didn’t need every extraordinary moment to become anything more than it already was.
+
+The year reminded me that anything can happen, even if rarely what I expected. I end it feeling grateful for what _did_ happen, even if I still feel the occasional pang as those moments recede further into the past.
+
+I’m searching for a neat conclusion, but the end of a year doesn’t mean everything needs to be resolved. The events of 2026 will undoubtedly shape the start of 2027. However, this particular moment is an opportunity to pause, reflect, and decide what I want to take with me into the new year.
+
+Next week, I return to the Alps to have another go at skiing, hopefully make new friends and discover new opportunities for adventure. As I do so, I’ll try to take the terrain as I find it, not as I wish it to be, and above all be grateful that I’m able to enjoy these moments at all, however fleeting they may be.
+
+***
+
+See also: 2026 in [music][23], [numbers][24] and [photos][25].
+
+[1]: /2026/004/a1/2025_in_review/
+[2]: /2026/054/a1/ski-school/
+[3]: https://goodmachine.team
+[4]: https://github.com/nhsuk/nhsuk-frontend
+[5]: https://x-govuk.org/
+[6]: https://bradshaws.guide
+[7]: https://getindiekit.com
+[8]: https://purpose.app/
+[9]: https://uk.bookshop.org/p/books/and-away-bob-mortimer/661e4f247eefc3e3
+[10]: https://uk.bookshop.org/p/books/the-satsuma-complex-bob-mortimer/f8f82862a539452d
+[11]: https://uk.bookshop.org/p/books/the-hotel-avocado-bob-mortimer/243a887b6e862181
+[12]: https://uk.bookshop.org/p/books/the-great-gatsby-f-scott-fitzgerald/aea90f12ecb8d48e
+[13]: https://uk.bookshop.org/p/books/the-go-between-l-p-hartley/fd876f54ebe6ebcc
+[14]: https://michaellivesforever.com/
+[15]: /2026/123/a1/great_north/
+[16]: /2026/128/a1/teazle/
+[17]: https://www.threepeakschallenge.uk
+[18]: https://surreywalks.co.uk/surrey-three-peaks-challenge/
+[19]: /2026/298/a1/watch_trap/
+[20]: https://iandunt.substack.com/p/nostalgia-is-a-terrible-drug-9e2
+[21]: https://2026.ffconf.org/
+[22]: https://en.wikipedia.org/wiki/Hauntology
+[23]: /2026/361/a1/2026_in_music/
+[24]: /2026/363/a1/2026_in_numbers/
+[25]: /2026/365/a1/2026_in_photos/
+
+*[AI]: artificial intelligence
