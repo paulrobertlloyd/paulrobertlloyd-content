@@ -1,0 +1,8 @@
+---
+date: 2027-01-01T23:00:00.000+00:00
+photo:
+  - url: /media/2027/001/p1/1.jpg
+    alt: A man stands at the approach of a bowling lane, mid-throw as a bowling ball rolls forward. The alley glows under purple and blue lighting, with colourful abstract artwork and lane numbers visible on the wall behind the pins.
+---
+
+Fuck it, Dude, let’s go bowling.
