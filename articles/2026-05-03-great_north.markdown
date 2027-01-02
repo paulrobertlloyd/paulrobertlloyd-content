@@ -1,5 +1,5 @@
 ---
-title: Great North Fun
+title: Great north fun
 date: 2026-05-03T23:30:00+01:00
 location:
   locality: Brighton
